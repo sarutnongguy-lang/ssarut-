@@ -1,0 +1,13 @@
+// Online C++ compiler to run C++ program online
+#include ‹iostream> 
+using namespace std;
+
+int main() {
+ char favorite;
+ cout << "จงบอกตัวอักษรที่คุณชอบ :
+   \n << endl;
+ cin >> favorite;
+ cout «< "ตัวอักษรนี้คือ : " favorite;
+
+ return 0;
+}
